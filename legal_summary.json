@@ -1,0 +1,48 @@
+{
+    "document_overview": {
+        "total_sentences": 26,
+        "total_chunks": 1,
+        "entities_found": 7
+    },
+    "executive_summary": {
+        "title": "Executive Summary",
+        "content": "Disclosing Party: ABC Corporation, a company organized under the laws of Delaware,\nwith its principal office at 123 Business St., Wilmington, DE. \"Confidential Information\" shall mean any data or information, oral or written,\ndisclosed by the Disclosing Party to the Receiving Party, including but not limited to\ntrade secrets, business plans, and technical specifications. TERM AND TERMINATION\nThis Agreement shall commence on the Effective Date and continue for a period of\ntwo (2) years unless terminated earlier by either party with thirty (30) days written\nnotice. GOVERNING LAW\nThis Agreement shall be governed by and construed in accordance with the laws of the\nState of Delaware, without regard to its conflict of laws principles. LIMITATION OF LIABILITY\nNeither party shall be liable for any indirect, incidental, or consequential damages\narising from this Agreement, except in cases of gross negligence or willful misconduct.",
+        "sentence_count": 5,
+        "compression_ratio": "5/26 (19.2%)"
+    },
+    "key_points": {
+        "parties_involved": [
+            "abc corporation (ORGANIZATION)",
+            "wilmington de 2 (ORGANIZATION)"
+        ],
+        "key_obligations": [
+            "nondisclosure agreement nondisclosure agreement agreement entered september 4 2025 effective date 1 disclosing party abc corporation company organized laws delaware principal office 123 business st wi..."
+        ],
+        "important_dates": [
+            "thirty 30 days",
+            "september 4 2025",
+            "two 2 years"
+        ],
+        "financial_terms": [],
+        "penalty_clauses": [
+            "nondisclosure agreement nondisclosure agreement agreement entered september 4 2025 effective date 1 disclosing party abc corporation company organized laws delaware principal office 123 business st wi..."
+        ],
+        "legal_references": []
+    },
+    "risk_assessment": {
+        "high_risk": [],
+        "medium_risk": [],
+        "low_risk": [],
+        "risk_score": 0,
+        "overall_risk": "LOW RISK"
+    },
+    "entity_statistics": {
+        "total_chunks": 1,
+        "parties_found": 2,
+        "dates_found": 3,
+        "monetary_values_found": 0,
+        "obligations_found": 1,
+        "penalties_found": 1,
+        "sections_found": 0
+    }
+}

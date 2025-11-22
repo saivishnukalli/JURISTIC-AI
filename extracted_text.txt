@@ -1,0 +1,43 @@
+NON-DISCLOSURE AGREEMENT
+This Non-Disclosure Agreement ("Agreement") is entered into as of September 4, 2025
+("Effective Date"), by and between:
+1. Disclosing Party: ABC Corporation, a company organized under the laws of Delaware,
+with its principal office at 123 Business St., Wilmington, DE.
+2. Receiving Party: XYZ Enterprises, a company organized under the laws of California,
+with its principal office at 456 Innovation Dr., San Francisco, CA.
+WHEREAS, the Disclosing Party possesses certain confidential information;
+WHEREAS, the Receiving Party desires to receive such information for the purpose of
+evaluating a potential business relationship;
+NOW, THEREFORE, in consideration of the mutual promises herein, the parties agree as
+follows:
+1. DEFINITIONS
+a. "Confidential Information" shall mean any data or information, oral or written,
+disclosed by the Disclosing Party to the Receiving Party, including but not limited to
+trade secrets, business plans, and technical specifications.
+b. "Authorized Use" shall mean the evaluation of a potential business collaboration
+between the parties.
+2. OBLIGATIONS OF THE RECEIVING PARTY
+The Receiving Party shall:
+a. Maintain the Confidential Information in strict confidence.
+b. Not disclose such information to any third party without prior written consent of the
+Disclosing Party.
+c. Use the Confidential Information solely for the Authorized Use.
+
+3. TERM AND TERMINATION
+This Agreement shall commence on the Effective Date and continue for a period of
+two (2) years unless terminated earlier by either party with thirty (30) days written
+notice. Upon termination, the Receiving Party shall return or destroy all Confidential
+Information.
+4. GOVERNING LAW
+This Agreement shall be governed by and construed in accordance with the laws of the
+State of Delaware, without regard to its conflict of laws principles.
+5. LIMITATION OF LIABILITY
+Neither party shall be liable for any indirect, incidental, or consequential damages
+arising from this Agreement, except in cases of gross negligence or willful misconduct.
+6. ENTIRE AGREEMENT
+This Agreement constitutes the entire understanding between the parties and
+supersedes all prior agreements.
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective
+Date.
+[Signature lines]
+

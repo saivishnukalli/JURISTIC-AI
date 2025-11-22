@@ -1,0 +1,36 @@
+{
+    "executive_summary": "WHEREAS, the Disclosing Party possesses certain confidential information; WHEREAS, the Receiving Party desires to receive such information for the purpose of evaluating a potential business relationship; NOW, THEREFORE, in consideration of the mutual promises herein, the parties agree as follows: 1. \"Confidential Information\" shall mean any data or information, oral or written, disclosed by the Disclosing Party to the Receiving Party, including but not limited to trade secrets, business plans, and technical specifications. TERM AND TERMINATION This Agreement shall commence on the Effective Date and continue for a period of two (2) years unless terminated earlier by either party with thirty (30) days written notice. Upon termination, the Receiving Party shall return or destroy all Confidential Information. LIMITATION OF LIABILITY Neither party shall be liable for any indirect, incidental, or consequential damages arising from this Agreement, except in cases of gross negligence or willful misconduct.",
+    "key_points": {
+        "parties": [
+            "the Disclosing Party",
+            "the Receiving Party",
+            "Receiving Party",
+            "Confidential Information",
+            "the Effective Date"
+        ],
+        "financial_terms": [],
+        "important_dates": [
+            "30) days",
+            "September 4, 2025",
+            "2) years"
+        ],
+        "obligations": [
+            "\"Confidential Information\" shall mean any data or information, oral or written, disclosed by the Disclosing Party to the Receiving Party, including but not limited to trade secrets, business plans, and technical specifications.",
+            "\"Authorized Use\" shall mean the evaluation of a potential business collaboration between the parties.",
+            "The Receiving Party shall: a.",
+            "TERM AND TERMINATION This Agreement shall commence on the Effective Date and continue for a period of two (2) years unless terminated earlier by either party with thirty (30) days written notice.",
+            "Upon termination, the Receiving Party shall return or destroy all Confidential Information."
+        ],
+        "penalties": [
+            "TERM AND TERMINATION This Agreement shall commence on the Effective Date and continue for a period of two (2) years unless terminated earlier by either party with thirty (30) days written notice.",
+            "LIMITATION OF LIABILITY Neither party shall be liable for any indirect, incidental, or consequential damages arising from this Agreement, except in cases of gross negligence or willful misconduct."
+        ]
+    },
+    "risk_assessment": {
+        "score": 24,
+        "level": "MEDIUM RISK",
+        "notes": [
+            "Significant number of obligations or financial terms present."
+        ]
+    }
+}

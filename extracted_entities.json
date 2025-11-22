@@ -1,0 +1,58 @@
+{
+    "parties": [
+        {
+            "name": "abc corporation",
+            "type": "ORGANIZATION",
+            "chunk_id": 0,
+            "context": "nondisclosure agreement nondisclosure agreement agreement entered september 4 2025 effective date 1 disclosing party abc corporation company organized"
+        },
+        {
+            "name": "wilmington de 2",
+            "type": "ORGANIZATION",
+            "chunk_id": 0,
+            "context": "nondisclosure agreement nondisclosure agreement agreement entered september 4 2025 effective date 1 disclosing party abc corporation company organized"
+        }
+    ],
+    "dates": [
+        {
+            "text": "september 4 2025",
+            "chunk_id": 0,
+            "context": "nondisclosure agreement nondisclosure agreement agreement entered september 4 2025 effective date 1 disclosing party abc corporation company organized"
+        },
+        {
+            "text": "two 2 years",
+            "chunk_id": 0,
+            "context": "nondisclosure agreement nondisclosure agreement agreement entered september 4 2025 effective date 1 disclosing party abc corporation company organized"
+        },
+        {
+            "text": "thirty 30 days",
+            "chunk_id": 0,
+            "context": "nondisclosure agreement nondisclosure agreement agreement entered september 4 2025 effective date 1 disclosing party abc corporation company organized"
+        }
+    ],
+    "monetary_values": [],
+    "obligations": [
+        {
+            "keyword": "shall",
+            "chunk_id": 0,
+            "text": "nondisclosure agreement nondisclosure agreement agreement entered september 4 2025 effective date 1 disclosing party abc corporation company organized laws delaware principal office 123 business st wilmington de 2 receiving party xyz enterprises comp"
+        }
+    ],
+    "penalties": [
+        {
+            "keyword": "damages",
+            "chunk_id": 0,
+            "text": "nondisclosure agreement nondisclosure agreement agreement entered september 4 2025 effective date 1 disclosing party abc corporation company organized laws delaware principal office 123 business st wilmington de 2 receiving party xyz enterprises comp"
+        }
+    ],
+    "sections": [],
+    "statistics": {
+        "total_chunks": 1,
+        "parties_found": 2,
+        "dates_found": 3,
+        "monetary_values_found": 0,
+        "obligations_found": 1,
+        "penalties_found": 1,
+        "sections_found": 0
+    }
+}
